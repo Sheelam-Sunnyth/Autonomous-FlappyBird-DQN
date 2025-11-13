@@ -120,7 +120,5 @@ For each episode:
 ---
 
 ## 👨‍💻 Author
-**Srikanth Annavarapu**  
+**Sheelam Sunnyth**  
 B.Tech in Computer Science (AI & ML) – VIT-AP University  
-📍 Guntur, Andhra Pradesh  
-🔗 [GitHub: SrikanthA24](https://github.com/SrikanthA24)
